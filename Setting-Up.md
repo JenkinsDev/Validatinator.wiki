@@ -27,7 +27,7 @@ Move the Validatinator.min.js file to the directory that houses the rest of your
     <head></head>
     <body>
         <!-- Your HTML -->
-        <script type="text/javascript" src="./js/Validatinator.min.js"></script>
+        <script type="text/javascript" src="path/to/your/js/validatinator.min.js"></script>
     </body>
 </html>
 ```
