@@ -1,3 +1,7 @@
+Installing and setting up Validatinator is as easy as any other JavaScript "plugin," but we do offer something that makes this simple process even simpler; you can use [Bower](http://bower.io)!  Here we will show you how to install and set up Validatinator via bower and the original method.
+
+## Original Method
+
 #### Download The Source
 
 Before doing anything you will need to retrieve the source code by cloning the repository or downloading the zip from [HERE](https://github.com/JenkinsDev/Validatinator/archive/master.zip).  When working with Validatinator on a site that will be pushed to production make sure you download the source from the master branch, this branch will always contain the most stable, up-to-date, code.
