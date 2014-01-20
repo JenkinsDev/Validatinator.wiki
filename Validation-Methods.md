@@ -5,7 +5,6 @@ Checks to make sure the field's value is of an accepted type. Accepted Types are
 _How To Use_: `"my-fields-name-attribute": "accepted"`
 
 
-
 ### Alpha
 
 Checks to make sure the field's value only contains English alphabetical characters.
@@ -13,6 +12,7 @@ Checks to make sure the field's value only contains English alphabetical charact
 _How To Use_: `"my-fields-name-attribute": "alpha"`
 
 _Accepted Parameters_: **None**
+
 
 ### Alpha Dash
 
@@ -22,6 +22,7 @@ _How To Use_: `"my-fields-name-attribute": "alphaDash"`
 
 _Accepted Parameters_: **None**
 
+
 ### Alpha Numeric
 
 Checks to make sure the field's value only contains English alphabetical characters, underscores, hyphens and numerical values.
@@ -29,6 +30,7 @@ Checks to make sure the field's value only contains English alphabetical charact
 _How To Use_: `"my-fields-name-attribute": "alphaNum"`
 
 _Accepted Parameters_: **None**
+
 
 ### Between
 
@@ -38,6 +40,7 @@ _How To Use_: `"my-fields-name-attribute": "between:12,30"`
 
 _Accepted Parameters_: **Min**, **Max**
 
+
 ### Between Length
 
 Checks to make sure the field's value length is between the two provided values; minLength and maxLength.
@@ -45,6 +48,7 @@ Checks to make sure the field's value length is between the two provided values;
 _How To Use_: `"my-fields-name-attribute": "betweenLength:12,30"`
 
 _Accepted Parameters_: **Min Length**, **Max Length**
+
 
 ### Contains
 
@@ -54,6 +58,7 @@ _How To Use_: `"my-fields-name-attribute": "contains:foo,bar,baz,..."`
 
 _Accepted Parameters_: **Comma Separated List Of Values**
 
+
 ### Different
 
 Checks to make sure the field's value is different from another field's value; you supply the other field's name attribute.
@@ -61,6 +66,7 @@ Checks to make sure the field's value is different from another field's value; y
 _How To Use_: `"my-fields-name-attribute": "different:another-fields-name-attribute"`
 
 _Accepted Parameters_: **Another Field's Name Attribute**
+
 
 ### Digits Length
 
@@ -70,6 +76,7 @@ _How To Use_: `"my-fields-name-attribute": "digitsLength:10"`
 
 _Accepted Parameters_: **Length**
 
+
 ### Digits Length Between
 
 Checks to make sure the field's value is of numerical type and has a length, character wise, between the two supplied values; minLength and maxLength.
@@ -77,6 +84,7 @@ Checks to make sure the field's value is of numerical type and has a length, cha
 _How To Use_: `"my-fields-name-attribute": "digitsLength:10,50"`
 
 _Accepted Parameters_: **Min Length**, **Max Length**
+
 
 ### Email
 
@@ -86,6 +94,7 @@ _How To Use_: `"my-fields-name-attribute": "email"`
 
 _Accepted Parameters_: **None**
 
+
 ### IPv4
 
 Checks to make sure the field's value is a valid IPv4 address.
@@ -93,6 +102,7 @@ Checks to make sure the field's value is a valid IPv4 address.
 _How To Use_: `"my-fields-name-attribute": "ipv4"`
 
 _Accepted Parameters_: **None**
+
 
 ### Max
 
@@ -102,6 +112,7 @@ _How To Use_: `"my-fields-name-attribute": "max:10"`
 
 _Accepted Parameters_: **Max**
 
+
 ### Max Length
 
 Checks to make sure the field's value length is less than or equal to the provided value.
@@ -109,6 +120,7 @@ Checks to make sure the field's value length is less than or equal to the provid
 _How To Use_: `"my-fields-name-attribute": "maxLength:10"`
 
 _Accepted Parameters_: **Max Length**
+
 
 ### Min
 
@@ -118,6 +130,7 @@ _How To Use_: `"my-fields-name-attribute": "min:10"`
 
 _Accepted Parameters_: **Min**
 
+
 ### Min Length
 
 Checks to make sure the field's value length is greater than or equal to the provided value.
@@ -125,6 +138,7 @@ Checks to make sure the field's value length is greater than or equal to the pro
 _How To Use_: `"my-fields-name-attribute": "minLength:10"`
 
 _Accepted Parameters_: **Min Length**
+
 
 ### Not In
 
@@ -134,6 +148,7 @@ _How To Use_: `"my-fields-name-attribute": "notIn:foo,bar,baz,..."`
 
 _Accepted Parameters_: **Comma Separated List Of Values**
 
+
 ### Number
 
 Checks to make sure the field's value is of numerical type.
@@ -141,6 +156,7 @@ Checks to make sure the field's value is of numerical type.
 _How To Use_: `"my-fields-name-attribute": "number"`
 
 _Accepted Parameters_: **None**
+
 
 ### Required
 
@@ -150,6 +166,7 @@ _How To Use_: `"my-fields-name-attribute": "required"`
 
 _Accepted Parameters_: **None**
 
+
 ### Same
 
 Checks to make sure the field's value is the same as another field's value; you supply the other field's name attribute.
@@ -157,6 +174,7 @@ Checks to make sure the field's value is the same as another field's value; you 
 _How To Use_: `"my-fields-name-attribute": "same:another-fields-name-attribute"`
 
 _Accepted Parameters_: **Another Field's Name Attribute**
+
 
 ### URL
 
