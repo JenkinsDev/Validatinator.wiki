@@ -5,6 +5,7 @@ Checks to make sure the field's value is of an accepted type. Accepted Types are
 _How To Use_: `"my-fields-name-attribute": "accepted"`
 
 
+
 ### Alpha
 
 Checks to make sure the field's value only contains English alphabetical characters.
