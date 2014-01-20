@@ -1,5 +1,11 @@
 Installing and setting up Validatinator is as easy as any other JavaScript "plugin," but we do offer something that makes this simple process even simpler; you can use [Bower](http://bower.io)!  Here we will show you how to install and set up Validatinator via bower and the original method.
 
+## Bower Method
+
+#### 1 Step Wonder
+
+When installing with bower all it takes is one simple step to grab the most up-to-date version of Validatinator; within your Terminal or command prompt type the following command within your Project's base directory: `bower install validatinator`.
+
 ## Original Method
 
 #### Download The Source
