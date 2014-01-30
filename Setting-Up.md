@@ -4,7 +4,7 @@ Installing and setting up Validatinator is as easy as any other JavaScript "plug
 
 #### 1 Step Wonder
 
-When installing with bower all it takes is one simple step to grab the most up-to-date version of Validatinator; within your Terminal or command prompt type the following command within your Project's base directory: `bower install validatinator`.  This command will grab all of the Validatinator source files and place them in a directory called `bower_components`.  Now you just link the minified JavaScript file as you would with any other method: see [HERE](https://github.com/JenkinsDev/Validatinator/wiki/Setting-Up#linking-the-javascript-files).
+When installing with bower all it takes is one simple step to grab the most up-to-date version of Validatinator; within your Terminal or command prompt type the following command within your Project's base directory: `bower install validatinator`.  This command will grab all of the Validatinator source files and place them in a directory called `bower_components`.  Now you just link the minified JavaScript file as you would with any other method: see [HERE](https://github.com/JenkinsDev/Validatinator/wiki/Setting-Up#wiki-linking-the-javascript-files).
 
 ## Original Method
 
