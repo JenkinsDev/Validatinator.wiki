@@ -167,6 +167,24 @@ _How To Use_: `"my-fields-name-attribute": "required"`
 _Accepted Parameters_: **None**
 
 
+### Required If
+
+Checks to make sure the field's, the one under validation, value is not `null`, `undefined` or `false` IF the field passed in as the first parameter equals the value passed in as the second parameter.
+
+_How To Use_: `"my-fields-name-attribute": "requiredIf:my-second-fields-name-attribute:valueToTest"
+
+_Accepted Parameters_: **Another Field's Name Attribute** and **A Value To Test**
+
+
+### Required If Not
+
+Checks to make sure the field's, the one under validation, value is not `null`, `undefined` or `false` IF the field passed in as the first parameter DOES NOT equal the value passed in as the second parameter.
+
+_How To Use_: `"my-fields-name-attribute": "requiredIfNot:my-second-fields-name-attribute:valueToTest"
+
+_Accepted Parameters_: **Another Field's Name Attribute** and **A Value To Test**
+
+
 ### Same
 
 Checks to make sure the field's value is the same as another field's value; you supply the other field's name attribute.
