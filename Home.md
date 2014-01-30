@@ -1,4 +1,4 @@
-Current Release: 1.0.0-beta
+Current Release: 1.1.1-beta
 
 Validatinator is a simple, yet effective, vanilla JavaScript form validation "plugin." Validatinator is based off of one of PHP's most famous framework, Laravel.  Using Validatinator is as easy as instantiating a Validatinator object, calling the passes or fails methods and if there are failed validations then grabbing those validations from the errors property on the main object.
 
@@ -37,5 +37,7 @@ Validatinator is a simple, yet effective, vanilla JavaScript form validation "pl
     * [Not In](https://github.com/JenkinsDev/Validatinator/wiki/Validation-Methods#not-in)
     * [Number](https://github.com/JenkinsDev/Validatinator/wiki/Validation-Methods#number)
     * [Required](https://github.com/JenkinsDev/Validatinator/wiki/Validation-Methods#required)
+    * [Required If](https://github.com/JenkinsDev/Validatinator/wiki/Validation-Methods#required-if)
+    * [Required If Not](https://github.com/JenkinsDev/Validatinator/wiki/Validation-Methods#required-if-not)
     * [Same](https://github.com/JenkinsDev/Validatinator/wiki/Validation-Methods#same)
     * [URL](https://github.com/JenkinsDev/Validatinator/wiki/Validation-Methods#url)
