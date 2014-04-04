@@ -1,9 +1,10 @@
 ### Accepted
 
-Checks to make sure the field's value is of an accepted type. Accepted Types are "yes", "on", true and 1.
+Checks to make sure the current field's checked attribute is set to true.
 
 _How To Use_: `"my-fields-name-attribute": "accepted"`
 
+_Accepted Parameters_: **None**
 
 ### Alpha
 
