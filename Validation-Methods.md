@@ -60,6 +60,24 @@ _How To Use_: `"my-fields-name-attribute": "contains:foo,bar,baz,..."`
 _Accepted Parameters_: **Comma Separated List Of Values**
 
 
+### Date Before
+
+Checks to make sure the field's value, a date, came before the provided value.
+
+_How To Use_: `"my-fields-name-attribute": "dateBefore:03/06/2015"`
+
+_Accepted Parameters_: **None**
+
+
+### Date After
+
+Checks to make sure the field's value, a date, comes after the provided value.
+
+_How To Use_: `"my-fields-name-attribute": "dateAfter:03/06/2015"`
+
+_Accepted Parameters_: **None**
+
+
 ### Different
 
 Checks to make sure the field's value is different from another field's value; you supply the other field's name attribute.
