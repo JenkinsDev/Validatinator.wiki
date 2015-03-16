@@ -6,9 +6,7 @@ Here are two quick examples for adding custom validation methods:
 
 ```javascript
 Validatinator.prototype.validations.newValidation = function(fieldValue) {
-    if (fieldValue === "foo")
-        return true;
-    return false;
+    return fieldValue === "foo";
 }
 ```
 
@@ -22,9 +20,7 @@ Validatinator.prototype.validations.newestValidation = function(fieldValue, anot
     // form's name attribute as the first parameter.
     var anotherFieldsValue = this.utils.getFieldsValue(this.parent.currentForm, anotherFieldsName);
     
-    if (anotherFieldsValue !== fieldValue && anotherFieldsValue === "foobar")
-        return true;
-    return false;
+    return anotherFieldsValue !== fieldValue && anotherFieldsValue === "foobar";
 }
 ```
 
