@@ -52,3 +52,34 @@ var validatinator = new Validatinator(
     }
 );
 ```
+
+
+The above example changes the validation messages on a Validatinator instances 'global' scope.  If you'd like to fine tune it even further you can set custom messages on a per field instance.  See here:
+
+```javascript
+// We create our Validatinator instance we normally would, but we throw in a second parameter to the mix; this second
+// parameter accepts an object literal with the name of the validation method as the key and the error message as
+// the value.
+var validatinator = new Validatinator(
+    {
+        "my-forms-name-attribute": {
+            "my-fields-name-attribute": "required|min:5|max:20",
+            "i-am-another-field-in-the-above-form": "required|between:20,30",
+        },
+        "i-am-another-form": {
+            "i-am-a-field-in-the-new-form": "required|alphaNum",
+        }
+    },
+    {
+        "my-forms-name-attribute": {
+            "my-fields-name-attribute": {
+                "required": "This is a custom required validation message for our field `my-fields-name-attribute` within the `my-forms-name-attribute` form.",
+            },
+            "i-am-another-field-in-the-above-form": {
+                "required": "This is going to be completely different validation message than the field from above even though they are the same validation methods, `required`."
+            }
+        },
+        "newErrorMessage": "I am a totally new validation error message that will be called if the `newErrorMessage` validation method were to run and fail on a form field.  All forms and fields will inherit this message if they do not create their own custom validation message."
+    }
+);
+```
